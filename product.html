@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Details — ShopEase</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="loader-overlay" id="page-loader"><div class="loader-ring"></div></div>
+
+<header class="navbar">
+  <div class="container nav-top">
+    <a href="index.html" class="logo">Shop<span>Ease</span></a>
+    <form class="nav-search nav-search-form" role="search">
+      <input type="text" placeholder="Search for products, brands and more...">
+      <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </form>
+    <div class="nav-icons">
+      <button class="nav-icon-btn dark-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <a href="products.html" class="nav-icon-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+      <a href="login.html" class="nav-icon-btn" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+      <a href="cart.html" class="nav-icon-btn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge cart-badge">0</span></a>
+      <button class="hamburger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div class="nav-bottom">
+    <nav class="container nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="products.html?category=Electronics">Electronics</a>
+      <a href="products.html?category=Fashion">Fashion</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-drawer">
+  <i class="fa-solid fa-xmark drawer-close"></i>
+  <nav><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="login.html">Login</a></li>
+    <li><a href="cart.html">Cart</a></li>
+  </ul></nav>
+</div>
+<div class="drawer-overlay"></div>
+
+<section class="page-header" style="padding:32px 0;">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / <a href="products.html">Products</a> / <span id="pd-breadcrumb-name">Product</span></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:44px;" id="pd-wrap">
+  <div class="container">
+    <div class="pd-layout">
+      <div>
+        <div class="pd-gallery-main"><img id="pd-main-img" src="" alt="Product image"></div>
+        <div class="pd-thumbs" id="pd-thumbs"></div>
+      </div>
+      <div class="pd-info">
+        <span class="product-cat" id="pd-category"></span>
+        <h1 id="pd-name"></h1>
+        <div class="product-rating" id="pd-rating"></div>
+        <div class="pd-price-row">
+          <span class="price-now" id="pd-price-now"></span>
+          <span id="pd-price-old"></span>
+        </div>
+        <div class="pd-stock"><i class="fa-solid fa-circle"></i> In Stock, ready to ship</div>
+        <p class="pd-desc" id="pd-desc"></p>
+
+        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+          <div class="qty-selector">
+            <button id="qty-minus" type="button">−</button>
+            <span id="qty-count">1</span>
+            <button id="qty-plus" type="button">+</button>
+          </div>
+          <button class="nav-icon-btn" id="pd-wishlist" style="border:1px solid var(--border);" aria-label="Add to wishlist"><i class="fa-regular fa-heart"></i></button>
+        </div>
+
+        <div class="pd-actions">
+          <button class="btn btn-primary" id="pd-add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+          <button class="btn btn-gold" id="pd-buy-now"><i class="fa-solid fa-bolt"></i> Buy Now</button>
+        </div>
+
+        <div class="pd-meta-list" id="pd-meta-list"></div>
+      </div>
+    </div>
+
+    <div class="pd-tabs">
+      <button class="pd-tab-btn active" data-tab="tab-description">Description</button>
+      <button class="pd-tab-btn" data-tab="tab-features">Features</button>
+      <button class="pd-tab-btn" data-tab="tab-specs">Specifications</button>
+    </div>
+    <div class="pd-tab-panel active" id="tab-description">
+      <p id="pd-tab-desc-text" style="max-width:720px;"></p>
+    </div>
+    <div class="pd-tab-panel" id="tab-features"><ul id="pd-features"></ul></div>
+    <div class="pd-tab-panel" id="tab-specs"><div id="pd-spec-panel"></div></div>
+
+    <div class="section-head" style="margin-top:64px;">
+      <div><span class="eyebrow">You may also like</span><h2>Related Products</h2></div>
+    </div>
+    <div class="products-grid" id="related-grid"></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-about">
+      <a href="index.html" class="logo">Shop<span>Ease</span></a>
+      <p>Modern essentials, curated with care.</p>
+      <div class="footer-social"><a href="#"><i class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-x-twitter"></i></a></div>
+    </div>
+    <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Support</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Returns</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms</a></li></ul></div>
+    <div><h4>Newsletter</h4><form class="newsletter-form"><input type="email" placeholder="Your email" required><button type="submit"><i class="fa-solid fa-paper-plane"></i></button></form></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 ShopEase. All rights reserved.</span></div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const el = document.getElementById('pd-tab-desc-text');
+    const descSource = document.getElementById('pd-desc');
+    if (el && descSource) el.textContent = descSource.textContent;
+    // keep tab description synced whenever pd-desc updates
+    const obs = new MutationObserver(() => { el.textContent = descSource.textContent; });
+    if (descSource) obs.observe(descSource, { childList: true });
+  });
+</script>
+</body>
+</html>

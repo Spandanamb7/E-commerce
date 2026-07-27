@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart — ShopEase</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="loader-overlay" id="page-loader"><div class="loader-ring"></div></div>
+
+<header class="navbar">
+  <div class="container nav-top">
+    <a href="index.html" class="logo">Shop<span>Ease</span></a>
+    <form class="nav-search nav-search-form" role="search">
+      <input type="text" placeholder="Search for products, brands and more...">
+      <button type="submit" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+    </form>
+    <div class="nav-icons">
+      <button class="nav-icon-btn dark-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <a href="products.html" class="nav-icon-btn" aria-label="Wishlist"><i class="fa-regular fa-heart"></i></a>
+      <a href="login.html" class="nav-icon-btn" aria-label="Account"><i class="fa-regular fa-user"></i></a>
+      <a href="cart.html" class="nav-icon-btn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge cart-badge">0</span></a>
+      <button class="hamburger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div class="nav-bottom">
+    <nav class="container nav-links">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-drawer">
+  <i class="fa-solid fa-xmark drawer-close"></i>
+  <nav><ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul></nav>
+</div>
+<div class="drawer-overlay"></div>
+
+<section class="page-header">
+  <div class="container">
+    <span class="eyebrow">Step 1 of 2</span>
+    <h1>Your Cart</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> / Cart</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cart-layout">
+      <div id="cart-items-list"></div>
+
+      <div class="cart-summary">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal</span><span id="cart-subtotal">$0.00</span></div>
+        <div class="summary-row"><span>Shipping</span><span id="cart-shipping">$0.00</span></div>
+        <div class="summary-row"><span>Tax (8%)</span><span id="cart-tax">$0.00</span></div>
+        <div class="coupon-row">
+          <input type="text" placeholder="Coupon code">
+          <button class="btn btn-outline btn-sm" onclick="showToast('Coupon code applied where valid.', 'info')">Apply</button>
+        </div>
+        <div class="summary-row total"><span>Total</span><span id="cart-total">$0.00</span></div>
+        <a href="checkout.html" class="btn btn-primary btn-block mt-24" id="go-to-checkout">Proceed to Checkout <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="products.html" class="btn btn-outline btn-block mt-24" style="margin-top:10px;">Continue Shopping</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-top">
+    <div class="footer-about">
+      <a href="index.html" class="logo">Shop<span>Ease</span></a>
+      <p>Modern essentials, curated with care.</p>
+      <div class="footer-social"><a href="#"><i class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-x-twitter"></i></a></div>
+    </div>
+    <div><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Support</h4><ul><li><a href="#">Help Center</a></li><li><a href="#">Returns</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms</a></li></ul></div>
+    <div><h4>Newsletter</h4><form class="newsletter-form"><input type="email" placeholder="Your email" required><button type="submit"><i class="fa-solid fa-paper-plane"></i></button></form></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 ShopEase. All rights reserved.</span></div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

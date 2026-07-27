@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account — ShopEase</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="loader-overlay" id="page-loader"><div class="loader-ring"></div></div>
+
+<header class="navbar">
+  <div class="container nav-top">
+    <a href="index.html" class="logo">Shop<span>Ease</span></a>
+    <div style="flex:1;"></div>
+    <div class="nav-icons">
+      <button class="nav-icon-btn dark-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <a href="cart.html" class="nav-icon-btn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="badge cart-badge">0</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="auth-wrap">
+  <div class="auth-card">
+    <a href="index.html" class="logo">Shop<span>Ease</span></a>
+    <h2 class="text-center">Create your account</h2>
+    <p class="sub">Join ShopEase for faster checkout, order tracking, and member-only deals.</p>
+
+    <form id="register-form" novalidate>
+      <div class="form-group" id="reg-name-group">
+        <label>Full Name</label>
+        <input type="text" id="reg-name" placeholder="Jane Doe">
+        <span class="form-error">Please enter your full name.</span>
+      </div>
+      <div class="form-group" id="reg-email-group">
+        <label>Email Address</label>
+        <input type="email" id="reg-email" placeholder="you@example.com">
+        <span class="form-error">Enter a valid email address.</span>
+      </div>
+      <div class="form-group" id="reg-phone-group">
+        <label>Phone Number</label>
+        <input type="tel" id="reg-phone" placeholder="+1 (555) 000-0000">
+        <span class="form-error">Enter a valid phone number.</span>
+      </div>
+      <div class="form-group" id="reg-pass-group">
+        <label>Password</label>
+        <div class="password-wrap">
+          <input type="password" id="reg-password" placeholder="At least 8 characters">
+          <i class="fa-solid fa-eye toggle-pass" onclick="togglePasswordVisibility('reg-password', this)"></i>
+        </div>
+        <span class="form-error">Password must be at least 8 characters.</span>
+      </div>
+      <div class="form-group" id="reg-confirm-group">
+        <label>Confirm Password</label>
+        <div class="password-wrap">
+          <input type="password" id="reg-confirm" placeholder="Re-enter your password">
+          <i class="fa-solid fa-eye toggle-pass" onclick="togglePasswordVisibility('reg-confirm', this)"></i>
+        </div>
+        <span class="form-error">Passwords do not match.</span>
+      </div>
+      <div class="auth-row">
+        <label><input type="checkbox" id="reg-terms"> I agree to the <a href="#">Terms &amp; Privacy Policy</a></label>
+      </div>
+      <button type="submit" class="btn btn-gold btn-block">Create Account</button>
+    </form>
+
+    <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-bottom"><span>© 2026 ShopEase. All rights reserved.</span></div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
